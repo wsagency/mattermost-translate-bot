@@ -1,0 +1,29 @@
+{
+  "name": "mattermost-translate-bot",
+  "version": "1.0.0",
+  "description": "AI-powered translation slash command for Mattermost using GPT-4o-mini",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "mattermost",
+    "translation",
+    "openai",
+    "gpt-4o-mini",
+    "slash-command",
+    "bot"
+  ],
+  "author": "WS Agency",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wsagency/mattermost-translate-bot"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "openai": "^4.20.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  }
+}
